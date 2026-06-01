@@ -1,0 +1,6 @@
+{
+  "name": "bible-timeline-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bible timeline explorer with an AI generator (Gemini), for church youth ministry. The serverless function keeps the API key server-side."
+}
